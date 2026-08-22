@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+tunnel.log
+tunnel.err
+.env
+
+# 本地用户数据与缓存，不推到公开仓库
+db.json
+db.backup-*.json
+db.json.safety-*
+jobs_cache.json
+jobs_cache.backup-*.json
+jobs_cache.json.broken-*
+feishu_library_cache.json

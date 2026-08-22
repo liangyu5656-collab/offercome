@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charSet="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="assets/css/dd75fc5118fc4458.css" data-precedence="next"/>
+<link rel="stylesheet" href="assets/css/ff5b413908a5c974.css" data-precedence="next"/>
+<title>Offercome - 秋招投递工作台</title>
+<meta name="description" content="专为大学生设计的秋招投递管理工具"/>
+<link rel="shortcut icon" href="icon.svg"/>
+<link rel="icon" href="icon.svg"/>
+<link rel="apple-touch-icon" href="icon.svg"/>
+</head>
+<body>
+<div class="min-h-screen bg-[linear-gradient(135deg,#f8fbff_0%,#edf5ff_48%,#f7fbff_100%)]">
+<div class="lg:grid lg:min-h-screen lg:grid-cols-[272px_1fr]">
+<aside class="hidden border-r border-[#DDEAFF]/90 bg-white/88 shadow-[8px_0_32px_rgba(37,99,235,0.05)] backdrop-blur-xl lg:block">
+<div class="sticky top-0 flex h-screen min-h-0 flex-col overflow-hidden px-5 py-4 xl:py-6 [@media(max-height:760px)]:py-3">
+<a class="mb-5 flex shrink-0 items-center gap-3 px-1 xl:mb-8 [@media(max-height:760px)]:mb-3" href="home.html">
+<div class="relative flex shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-blue-700 text-white shadow-[0_12px_26px_rgba(37,99,235,0.22)] h-12 w-12 [@media(max-height:760px)]:h-10 [@media(max-height:760px)]:w-10">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-6 w-6 [@media(max-height:760px)]:h-5 [@media(max-height:760px)]:w-5">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles absolute -right-1 -top-1 h-4 w-4 rounded-full bg-white p-0.5 text-blue-500 shadow-sm">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg></div>
+<div class="min-w-0">
+<p class="text-[22px] font-bold leading-tight text-slate-950">Offer<span class="text-primary">come</span></p>
+<p class="mt-1 text-xs leading-5 text-slate-500 [@media(max-height:760px)]:hidden">我的秋招投递工作台</p></div>
+</a>
+<nav class="scrollbar-thin min-h-0 flex-1 space-y-1.5 overflow-y-auto pr-1">
+<a aria-current="page" class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2 bg-blue-50 text-primary shadow-[inset_0_0_0_1px_rgba(59,130,246,0.12),0_10px_22px_rgba(37,99,235,0.08)]" href="home.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-primary">
+<rect width="7" height="9" x="3" y="3" rx="1">
+</rect>
+<rect width="7" height="5" x="14" y="3" rx="1">
+</rect>
+<rect width="7" height="9" x="14" y="12" rx="1">
+</rect>
+<rect width="7" height="5" x="3" y="16" rx="1">
+</rect>
+</svg>
+<span>总览</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="jobs.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>
+<span>我的投递</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="companies.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path>
+<path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path>
+<path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path>
+<path d="M10 6h4"></path>
+<path d="M10 10h4"></path>
+<path d="M10 14h4"></path>
+<path d="M10 18h4"></path>
+</svg>
+<span>校招信息库</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="jobs-new.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-plus2 h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M3 15h6"></path>
+<path d="M6 12v6"></path>
+</svg>
+<span>添加岗位</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="resumes.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M10 9H8"></path>
+<path d="M16 13H8"></path>
+<path d="M16 17H8"></path>
+</svg>
+<span>简历管理</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="resumes-builder.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-pen-line h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="m18 5-2.414-2.414A2 2 0 0 0 14.172 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2"></path>
+<path d="M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path>
+<path d="M8 18h1"></path>
+</svg>
+<span>简历制作</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="resume-autofill.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg>
+<span>自动填充</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="ai-match.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M12 8V4H8"></path>
+<rect width="16" height="12" x="4" y="8" rx="2">
+</rect>
+<path d="M2 14h2"></path>
+<path d="M20 14h2"></path>
+<path d="M15 13v2"></path>
+<path d="M9 13v2"></path>
+</svg>
+<span>AI 匹配</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="resumes-optimize.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand-sparkles h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path>
+<path d="m14 7 3 3"></path>
+<path d="M5 6v4"></path>
+<path d="M19 14v4"></path>
+<path d="M10 2v2"></path>
+<path d="M7 8H3"></path>
+<path d="M21 16h-4"></path>
+<path d="M11 3H9"></path>
+</svg>
+<span>简历优化</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="review.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-list h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="M12 11h4"></path>
+<path d="M12 16h4"></path>
+<path d="M8 11h.01"></path>
+<path d="M8 16h.01"></path>
+</svg>
+<span>投递复盘</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="profile.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<circle cx="12" cy="8" r="5">
+</circle>
+<path d="M20 21a8 8 0 0 0-16 0"></path>
+</svg>
+<span>个人中心</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="pricing.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+<path d="M18 17V9"></path>
+<path d="M13 17V5"></path>
+<path d="M8 17v-3"></path>
+</svg>
+<span>会员中心</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="free-benefits.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<rect x="3" y="8" width="18" height="4" rx="1">
+</rect>
+<path d="M12 8v13"></path>
+<path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+<path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+</svg>
+<span>免费福利</span>
+</a>
+</nav>
+<div class="shrink-0 pt-3 [@media(max-height:760px)]:pt-2">
+<div class="[@media(max-height:760px)]:hidden">
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" href="login.html?redirect=%2Fhome%2F">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-in h-4 w-4">
+<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+<polyline points="10 17 15 12 10 7"></polyline>
+<line x1="15" x2="3" y1="12" y2="12"></line>
+</svg>登录 / 注册</a></div>
+<div class="hidden [@media(max-height:760px)]:block">
+<a class="inline-flex min-w-0 items-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-[0_10px_22px_rgba(37,99,235,0.22)] hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-10 px-4 py-2 w-full justify-between" href="login.html?redirect=%2Fhome%2F">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-in h-4 w-4">
+<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+<polyline points="10 17 15 12 10 7"></polyline>
+<line x1="15" x2="3" y1="12" y2="12"></line>
+</svg>
+<span class="sm:hidden">登录</span>
+<span class="hidden sm:inline">登录 / 注册</span>
+</a></div></div></div>
+</aside>
+<div class="min-w-0">
+<header class="sticky top-0 z-20 border-b border-[#DDEAFF] bg-white/92 px-4 py-3 shadow-sm backdrop-blur-xl lg:hidden">
+<div class="mb-3 flex items-center justify-between gap-3">
+<a class="flex min-w-0 items-center gap-2" href="home.html">
+<div class="relative flex shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-blue-700 text-white shadow-[0_12px_26px_rgba(37,99,235,0.22)] h-9 w-9">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-5 w-5">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles absolute -right-1 -top-1 h-4 w-4 rounded-full bg-white p-0.5 text-blue-500 shadow-sm">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg></div>
+<div class="min-w-0">
+<p class="truncate text-base font-bold leading-tight">Offer<span class="text-primary">come</span></p>
+<p class="truncate text-xs text-muted-foreground">我的秋招投递工作台</p></div>
+</a>
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-[0_10px_22px_rgba(37,99,235,0.22)] hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-10 px-4 py-2" href="login.html?redirect=%2Fhome%2F">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-in h-4 w-4">
+<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+<polyline points="10 17 15 12 10 7"></polyline>
+<line x1="15" x2="3" y1="12" y2="12"></line>
+</svg>
+<span class="sm:hidden">登录</span>
+<span class="hidden sm:inline">登录 / 注册</span>
+</a></div>
+<nav class="scrollbar-thin -mx-4 flex gap-2 overflow-x-auto px-4 pb-1">
+<a aria-current="page" class="flex shrink-0 items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-medium transition-all border-blue-200 bg-blue-50 text-primary shadow-sm" href="home.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard h-3.5 w-3.5">
+<rect width="7" height="9" x="3" y="3" rx="1">
+</rect>
+<rect width="7" height="5" x="14" y="3" rx="1">
+</rect>
+<rect width="7" height="9" x="14" y="12" rx="1">
+</rect>
+<rect width="7" height="5" x="3" y="16" rx="1">
+</rect>
+</svg>总览</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="jobs.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-3.5 w-3.5">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>我的投递</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="companies.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 h-3.5 w-3.5">
+<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path>
+<path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path>
+<path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path>
+<path d="M10 6h4"></path>
+<path d="M10 10h4"></path>
+<path d="M10 14h4"></path>
+<path d="M10 18h4"></path>
+</svg>校招信息库</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="jobs-new.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-plus2 h-3.5 w-3.5">
+<path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M3 15h6"></path>
+<path d="M6 12v6"></path>
+</svg>添加岗位</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="resumes.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text h-3.5 w-3.5">
+<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M10 9H8"></path>
+<path d="M16 13H8"></path>
+<path d="M16 17H8"></path>
+</svg>简历管理</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="resumes-builder.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-pen-line h-3.5 w-3.5">
+<path d="m18 5-2.414-2.414A2 2 0 0 0 14.172 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2"></path>
+<path d="M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path>
+<path d="M8 18h1"></path>
+</svg>简历制作</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="resume-autofill.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-3.5 w-3.5">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg>自动填充</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="ai-match.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot h-3.5 w-3.5">
+<path d="M12 8V4H8"></path>
+<rect width="16" height="12" x="4" y="8" rx="2">
+</rect>
+<path d="M2 14h2"></path>
+<path d="M20 14h2"></path>
+<path d="M15 13v2"></path>
+<path d="M9 13v2"></path>
+</svg>AI 匹配</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="resumes-optimize.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand-sparkles h-3.5 w-3.5">
+<path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path>
+<path d="m14 7 3 3"></path>
+<path d="M5 6v4"></path>
+<path d="M19 14v4"></path>
+<path d="M10 2v2"></path>
+<path d="M7 8H3"></path>
+<path d="M21 16h-4"></path>
+<path d="M11 3H9"></path>
+</svg>简历优化</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="review.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-list h-3.5 w-3.5">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="M12 11h4"></path>
+<path d="M12 16h4"></path>
+<path d="M8 11h.01"></path>
+<path d="M8 16h.01"></path>
+</svg>投递复盘</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="profile.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round h-3.5 w-3.5">
+<circle cx="12" cy="8" r="5">
+</circle>
+<path d="M20 21a8 8 0 0 0-16 0"></path>
+</svg>个人中心</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="pricing.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column h-3.5 w-3.5">
+<path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+<path d="M18 17V9"></path>
+<path d="M13 17V5"></path>
+<path d="M8 17v-3"></path>
+</svg>会员中心</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="free-benefits.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift h-3.5 w-3.5">
+<rect x="3" y="8" width="18" height="4" rx="1">
+</rect>
+<path d="M12 8v13"></path>
+<path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+<path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+</svg>免费福利</a>
+</nav>
+</header>
+<main class="mx-auto min-w-0 w-full max-w-[1480px] px-3 py-4 sm:px-6 lg:px-8 lg:py-8 xl:px-10">
+<div class="animate-fade-up space-y-6">
+<section class="relative overflow-hidden rounded-lg border border-[#DCE8FF] bg-[linear-gradient(120deg,#eef6ff_0%,#ffffff_45%,#dbeafe_100%)] p-6 shadow-soft sm:p-8">
+<div class="relative z-10 grid gap-6 lg:grid-cols-[minmax(0,1fr)_520px] lg:items-center">
+<div class="max-w-2xl">
+<p class="text-sm font-semibold text-primary">秋招总览</p>
+<h1 class="mt-3 text-4xl font-bold leading-tight text-slate-950 sm:text-5xl">Offer<span class="text-primary">come</span></h1>
+<p class="mt-3 text-xl font-semibold text-slate-900">秋招投递工作台</p>
+<p class="mt-3 text-sm leading-6 text-slate-600 sm:text-base">科学规划、精准匹配、高效投递，把岗位、简历、AI 分析和行动计划放在同一个工作台。</p>
+<div class="mt-5 inline-flex items-center gap-2 rounded-lg border border-white/80 bg-white/72 px-3 py-1.5 text-xs font-medium text-slate-600 shadow-sm">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check h-3.5 w-3.5 text-emerald-500">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="m9 12 2 2 4-4"></path>
+</svg>账号数据已同步，继续推进今天的投递节奏</div></div>
+<div class="relative hidden min-h-[230px] lg:block">
+<div class="absolute left-8 top-2 h-36 w-44 rotate-[-4deg] rounded-lg border border-white/80 bg-white/70 p-4 shadow-soft backdrop-blur">
+<div class="mb-4 flex items-center justify-between">
+<div class="h-8 w-8 rounded-lg bg-blue-50 text-primary">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business m-2 h-4 w-4">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg></div>
+<div class="inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium transition-colors border-transparent bg-emerald-50 text-emerald-700">Offer</div></div>
+<div class="space-y-2">
+<div class="h-2 rounded-full bg-blue-100"></div>
+<div class="h-2 w-3/4 rounded-full bg-indigo-100"></div>
+<div class="h-2 w-1/2 rounded-full bg-emerald-100"></div></div></div>
+<div class="absolute left-48 top-10 flex h-28 w-36 rotate-[5deg] flex-col justify-between rounded-lg border border-white/80 bg-white/78 p-4 shadow-soft backdrop-blur">
+<div class="flex items-center justify-between">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-5 w-5 text-primary">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg>
+<span class="text-xs font-semibold text-blue-600">AI 92%</span></div>
+<div class="grid grid-cols-4 items-end gap-2">
+<span class="h-8 rounded bg-blue-200">
+</span>
+<span class="h-12 rounded bg-blue-400">
+</span>
+<span class="h-16 rounded bg-indigo-400">
+</span>
+<span class="h-10 rounded bg-sky-300">
+</span></div></div>
+<div class="absolute bottom-1 right-0 flex gap-3">
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border hover:-translate-y-0.5 hover:border-blue-200 min-h-11 py-2 border-white/80 bg-white/82 px-5 text-slate-950 shadow-[0_14px_26px_rgba(15,23,42,0.1)] backdrop-blur hover:bg-white hover:text-primary" href="ai-match.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-4 w-4">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg>AI 匹配</a>
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-11 py-2 px-5 shadow-[0_16px_30px_rgba(37,99,235,0.28)]" href="jobs-new.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加岗位</a></div></div>
+<div class="flex flex-col gap-2 sm:flex-row lg:hidden">
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] shadow-sm hover:-translate-y-0.5 hover:border-blue-200 min-h-11 px-5 py-2 bg-white/82 text-slate-950 backdrop-blur hover:bg-white hover:text-primary" href="ai-match.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-4 w-4">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg>AI 匹配</a>
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-[0_10px_22px_rgba(37,99,235,0.22)] hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-11 px-5 py-2" href="jobs-new.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加岗位</a></div></div></section>
+<section class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 group hover:-translate-y-1 hover:shadow-lift">
+<div class="flex min-h-[148px] items-start justify-between gap-4 p-5">
+<div class="min-w-0">
+<p class="text-sm font-medium text-slate-600">总岗位数</p>
+<p class="mt-2 text-3xl font-semibold leading-none text-slate-950">0</p>
+<p class="mt-3 text-xs leading-5 text-slate-500">覆盖互联网、国企、研究所等方向</p></div>
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br transition-transform duration-200 group-hover:scale-105 from-sky-100 to-blue-50 text-blue-600 shadow-[0_12px_24px_rgba(59,130,246,0.14)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-5 w-5">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg></div></div></div>
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 group hover:-translate-y-1 hover:shadow-lift">
+<div class="flex min-h-[148px] items-start justify-between gap-4 p-5">
+<div class="min-w-0">
+<p class="text-sm font-medium text-slate-600">已投递数量</p>
+<p class="mt-2 text-3xl font-semibold leading-none text-slate-950">0</p>
+<p class="mt-3 text-xs leading-5 text-slate-500">含笔试、面试、Offer 阶段</p></div>
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br transition-transform duration-200 group-hover:scale-105 from-violet-100 to-indigo-50 text-violet-600 shadow-[0_12px_24px_rgba(124,58,237,0.12)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-5 w-5">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg></div></div></div>
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 group hover:-translate-y-1 hover:shadow-lift">
+<div class="flex min-h-[148px] items-start justify-between gap-4 p-5">
+<div class="min-w-0">
+<p class="text-sm font-medium text-slate-600">面试中数量</p>
+<p class="mt-2 text-3xl font-semibold leading-none text-slate-950">0</p>
+<p class="mt-3 text-xs leading-5 text-slate-500">一面、二面、HR 面需要跟进</p></div>
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br transition-transform duration-200 group-hover:scale-105 from-amber-100 to-orange-50 text-orange-600 shadow-[0_12px_24px_rgba(245,158,11,0.12)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check h-5 w-5">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="m9 12 2 2 4-4"></path>
+</svg></div></div></div>
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 group hover:-translate-y-1 hover:shadow-lift">
+<div class="flex min-h-[148px] items-start justify-between gap-4 p-5">
+<div class="min-w-0">
+<p class="text-sm font-medium text-slate-600">Offer 数量</p>
+<p class="mt-2 text-3xl font-semibold leading-none text-slate-950">0</p>
+<p class="mt-3 text-xs leading-5 text-slate-500">继续比较城市、薪资和成长性</p></div>
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br transition-transform duration-200 group-hover:scale-105 from-emerald-100 to-teal-50 text-emerald-600 shadow-[0_12px_24px_rgba(16,185,129,0.12)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy h-5 w-5">
+<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+<path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+<path d="M4 22h16"></path>
+<path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+<path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+<path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+</svg></div></div></div></section>
+<section class="mt-6 grid gap-4 xl:grid-cols-[1.15fr_0.85fr]">
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 min-h-[324px] overflow-hidden hover:-translate-y-0.5 hover:shadow-lift xl:h-[338px]">
+<div class="flex flex-col gap-1.5 p-5">
+<div class="flex items-center justify-between gap-4">
+<div>
+<h3 class="text-base font-semibold leading-none">本周投递趋势</h3>
+<p class="text-sm text-muted-foreground">按天查看投递节奏，避免截止日前集中处理。</p></div>
+<div class="inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium transition-colors border-transparent bg-emerald-50 text-emerald-700">本周 <!-- -->0<!-- --> 个</div></div></div>
+<div class="p-5 pt-0">
+<div class="h-[236px] w-full overflow-hidden rounded-lg bg-[linear-gradient(180deg,#ffffff_0%,#f8fbff_100%)] xl:h-[228px]">
+<svg aria-label="本周投递趋势图" class="h-full w-full" role="img" viewBox="0 0 720 224">
+<defs>
+<linearGradient id="weeklyTrendLine" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0%" stop-color="#2563EB">
+</stop>
+<stop offset="100%" stop-color="#7C3AED">
+</stop></linearGradient>
+<linearGradient id="weeklyTrendArea" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#6366F1" stop-opacity="0.22">
+</stop>
+<stop offset="100%" stop-color="#3B82F6" stop-opacity="0.02">
+</stop></linearGradient>
+</defs>
+<g>
+<line stroke="#DDEAFF" stroke-dasharray="5 6" stroke-width="1" x1="38" x2="682" y1="38" y2="38"></line>
+<text fill="#64748B" font-size="12" x="8" y="42">3</text>
+</g>
+<g>
+<line stroke="#DDEAFF" stroke-dasharray="5 6" stroke-width="1" x1="38" x2="682" y1="86" y2="86"></line>
+<text fill="#64748B" font-size="12" x="8" y="90">2</text>
+</g>
+<g>
+<line stroke="#DDEAFF" stroke-dasharray="5 6" stroke-width="1" x1="38" x2="682" y1="134" y2="134"></line>
+<text fill="#64748B" font-size="12" x="8" y="138">1</text>
+</g>
+<g>
+<line stroke="#DDEAFF" stroke-dasharray="5 6" stroke-width="1" x1="38" x2="682" y1="182" y2="182"></line>
+<text fill="#64748B" font-size="12" x="8" y="186">0</text>
+</g>
+<path d="M 38 182 L 145.33333333333331 182 L 252.66666666666666 182 L 360 182 L 467.3333333333333 182 L 574.6666666666666 182 L 682 182 L 682 182 L 38 182 Z" fill="url(#weeklyTrendArea)"></path>
+<path d="M 38 182 L 145.33333333333331 182 L 252.66666666666666 182 L 360 182 L 467.3333333333333 182 L 574.6666666666666 182 L 682 182" fill="none" stroke="url(#weeklyTrendLine)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+<g>
+<circle cx="38" cy="182" fill="#ffffff" r="5" stroke="#4F46E5" stroke-width="3">
+</circle>
+<text fill="#0F172A" font-size="14" font-weight="700" text-anchor="middle" x="38" y="167">0</text>
+<text fill="#64748B" font-size="12" text-anchor="middle" x="38" y="213">周一</text>
+</g>
+<g>
+<circle cx="145.33333333333331" cy="182" fill="#ffffff" r="5" stroke="#4F46E5" stroke-width="3">
+</circle>
+<text fill="#0F172A" font-size="14" font-weight="700" text-anchor="middle" x="145.33333333333331" y="167">0</text>
+<text fill="#64748B" font-size="12" text-anchor="middle" x="145.33333333333331" y="213">周二</text>
+</g>
+<g>
+<circle cx="252.66666666666666" cy="182" fill="#ffffff" r="5" stroke="#4F46E5" stroke-width="3">
+</circle>
+<text fill="#0F172A" font-size="14" font-weight="700" text-anchor="middle" x="252.66666666666666" y="167">0</text>
+<text fill="#64748B" font-size="12" text-anchor="middle" x="252.66666666666666" y="213">周三</text>
+</g>
+<g>
+<circle cx="360" cy="182" fill="#ffffff" r="5" stroke="#4F46E5" stroke-width="3">
+</circle>
+<text fill="#0F172A" font-size="14" font-weight="700" text-anchor="middle" x="360" y="167">0</text>
+<text fill="#64748B" font-size="12" text-anchor="middle" x="360" y="213">周四</text>
+</g>
+<g>
+<circle cx="467.3333333333333" cy="182" fill="#ffffff" r="5" stroke="#4F46E5" stroke-width="3">
+</circle>
+<text fill="#0F172A" font-size="14" font-weight="700" text-anchor="middle" x="467.3333333333333" y="167">0</text>
+<text fill="#64748B" font-size="12" text-anchor="middle" x="467.3333333333333" y="213">周五</text>
+</g>
+<g>
+<circle cx="574.6666666666666" cy="182" fill="#ffffff" r="5" stroke="#4F46E5" stroke-width="3">
+</circle>
+<text fill="#0F172A" font-size="14" font-weight="700" text-anchor="middle" x="574.6666666666666" y="167">0</text>
+<text fill="#64748B" font-size="12" text-anchor="middle" x="574.6666666666666" y="213">周六</text>
+</g>
+<g>
+<circle cx="682" cy="182" fill="#ffffff" r="5" stroke="#4F46E5" stroke-width="3">
+</circle>
+<text fill="#0F172A" font-size="14" font-weight="700" text-anchor="middle" x="682" y="167">0</text>
+<text fill="#64748B" font-size="12" text-anchor="middle" x="682" y="213">周日</text>
+</g>
+</svg></div></div></div>
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 min-h-[324px] overflow-hidden hover:-translate-y-0.5 hover:shadow-lift xl:h-[338px]">
+<div class="flex flex-col gap-1.5 p-5">
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-ring h-5 w-5 text-amber-600">
+<path d="M10.268 21a2 2 0 0 0 3.464 0"></path>
+<path d="M22 8c0-2.3-.8-4.3-2-6"></path>
+<path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path>
+<path d="M4 2C2.8 3.7 2 5.7 2 8"></path>
+</svg>
+<h3 class="text-base font-semibold leading-none">3 天内截止</h3></div>
+<div class="inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium transition-colors border-transparent bg-emerald-50 text-emerald-700">0<!-- --> 个</div></div>
+<p class="text-sm text-muted-foreground">临近的投递、笔试和面试节点优先处理。</p></div>
+<div class="p-5 pt-0 pb-5">
+<div class="rounded-lg border border-dashed bg-slate-50 p-4 text-sm leading-6 text-muted-foreground">近 3 天没有即将截止的岗位，可以优先处理高匹配的长期机会。</div></div></div></section>
+<section class="mt-6 grid gap-4 lg:grid-cols-2">
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lift">
+<div class="flex flex-col gap-1.5 p-5">
+<div class="flex items-center justify-between gap-4">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock h-5 w-5 text-primary">
+<path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"></path>
+<path d="M16 2v4"></path>
+<path d="M8 2v4"></path>
+<path d="M3 10h5"></path>
+<path d="M17.5 17.5 16 16.3V14"></path>
+<circle cx="16" cy="16" r="6">
+</circle>
+</svg>
+<h3 class="text-base font-semibold leading-none">今日待办</h3></div>
+<div class="inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium transition-colors border-transparent bg-emerald-50 text-emerald-700">0<!-- --> 待完成</div></div>
+<p class="text-sm text-muted-foreground">根据截止、笔面试、跟进和结果状态自动生成。</p></div>
+<div class="p-5 pt-0">
+<div class="rounded-lg border border-dashed bg-slate-50 p-4 text-sm leading-6 text-muted-foreground">今天没有必须处理的岗位事项，可以继续补充高匹配岗位或更新简历版本。</div></div></div>
+<div class="min-w-0 max-w-full rounded-lg border bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 overflow-hidden border-blue-100 bg-[linear-gradient(135deg,#ffffff_0%,#f4f8ff_54%,#edf6ff_100%)] hover:-translate-y-0.5 hover:shadow-lift">
+<div class="flex flex-col gap-1.5 p-5">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot h-5 w-5 text-primary">
+<path d="M12 8V4H8"></path>
+<rect width="16" height="12" x="4" y="8" rx="2">
+</rect>
+<path d="M2 14h2"></path>
+<path d="M20 14h2"></path>
+<path d="M15 13v2"></path>
+<path d="M9 13v2"></path>
+</svg>
+<h3 class="text-base font-semibold leading-none">AI 建议</h3></div>
+<p class="text-sm text-muted-foreground">基于岗位截止日期、匹配度和简历版本生成。</p></div>
+<div class="p-5 pt-0 space-y-3">
+<div class="flex gap-3 rounded-lg bg-white/80 p-3 text-sm leading-6">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right mt-0.5 h-4 w-4 shrink-0 text-primary">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
+</svg>
+<span>先从校招信息库添加 3-5 个真实目标岗位，再补齐 JD、截止日期和绑定简历版本。</span></div>
+<div class="flex gap-3 rounded-lg bg-white/80 p-3 text-sm leading-6">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right mt-0.5 h-4 w-4 shrink-0 text-primary">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
+</svg>
+<span>完成第一批岗位录入后，系统会基于截止时间、匹配度和状态生成今日待办。</span></div>
+<div class="flex gap-3 rounded-lg bg-white/80 p-3 text-sm leading-6">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right mt-0.5 h-4 w-4 shrink-0 text-primary">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
+</svg>
+<span>上传简历后再进行 AI 匹配，优化记录会沉淀到对应简历版本下。</span></div></div></div></section>
+<section class="mt-6">
+<div class="min-w-0 max-w-full rounded-lg border text-card-foreground shadow-soft backdrop-blur transition-all duration-200 overflow-hidden border-primary/10 bg-white">
+<div class="flex flex-col gap-1.5 p-5 border-b bg-gradient-to-r from-cyan-50/90 via-white to-emerald-50/70">
+<div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-clock h-5 w-5">
+<path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"></path>
+<path d="M16 2v4"></path>
+<path d="M8 2v4"></path>
+<path d="M3 10h5"></path>
+<path d="M17.5 17.5 16 16.3V14"></path>
+<circle cx="16" cy="16" r="6">
+</circle>
+</svg></div>
+<div>
+<h3 class="text-base font-semibold leading-none">投递台历</h3>
+<p class="text-sm text-muted-foreground">按月汇总截止、投递、笔面试和结果事件。</p></div></div>
+<div class="flex items-center gap-2">
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary h-10 w-10" type="button" aria-label="上个月">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left h-4 w-4">
+<path d="m15 18-6-6 6-6"></path>
+</svg>
+</button>
+<div class="min-w-28 text-center text-sm font-semibold">2026 年 08 月</div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary h-10 w-10" type="button" aria-label="下个月">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button></div></div></div>
+<div class="space-y-4 p-4 sm:p-5">
+<div class="grid gap-3 sm:grid-cols-3">
+<div class="rounded-lg border bg-slate-50/80 p-3">
+<p class="text-xs text-muted-foreground">本月事件</p>
+<p class="mt-1 text-2xl font-semibold">0</p></div>
+<div class="rounded-lg border bg-cyan-50/60 p-3">
+<p class="text-xs text-muted-foreground">有安排日期</p>
+<p class="mt-1 text-2xl font-semibold">0</p></div>
+<div class="rounded-lg border bg-amber-50/60 p-3">
+<p class="text-xs text-muted-foreground">截止提醒</p>
+<p class="mt-1 text-2xl font-semibold">0</p></div></div>
+<div class="overflow-hidden rounded-lg border bg-white shadow-sm">
+<div class="scrollbar-thin overflow-x-auto">
+<div class="min-w-[640px] bg-gradient-to-br from-slate-50 via-white to-cyan-50/50 p-3 sm:min-w-[760px]">
+<div class="mb-2 grid grid-cols-7 gap-2 text-center text-xs font-semibold text-slate-500">
+<span class="rounded-md bg-white/80 py-2">周<!-- -->一</span>
+<span class="rounded-md bg-white/80 py-2">周<!-- -->二</span>
+<span class="rounded-md bg-white/80 py-2">周<!-- -->三</span>
+<span class="rounded-md bg-white/80 py-2">周<!-- -->四</span>
+<span class="rounded-md bg-white/80 py-2">周<!-- -->五</span>
+<span class="rounded-md bg-white/80 py-2">周<!-- -->六</span>
+<span class="rounded-md bg-white/80 py-2">周<!-- -->日</span></div>
+<div class="grid grid-cols-7 gap-2">
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">1</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">2</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">3</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0 border-cyan-300" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold text-primary">4</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">5</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">6</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">7</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">8</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">9</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">10</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">11</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">12</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">13</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">14</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">15</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">16</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">17</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">18</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">19</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">20</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">21</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">22</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">23</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">24</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">25</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">26</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">27</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">28</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">29</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">30</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<button type="button" class="flex min-h-24 flex-col rounded-lg border p-2.5 text-left text-sm transition hover:border-primary/40 hover:shadow-md bg-white/65 text-muted-foreground shadow-none hover:translate-y-0" aria-controls="home-calendar-selected-events" aria-expanded="false">
+<div class="flex items-start justify-between gap-2">
+<span class="text-base font-semibold">31</span></div>
+<div class="mt-auto flex min-h-6 flex-wrap items-end gap-1"></div>
+</button>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div>
+<div class="min-h-24 rounded-lg border border-transparent"></div></div></div></div></div></div></div></section></div>
+<!--$-->
+<!--/$-->
+</main></div></div></div>
+<script src="assets/js/store.js">
+</script>
+<script src="assets/js/ui.js">
+</script>
+<script src="assets/js/app.js">
+</script>
+<script src="assets/js/pages/home.js">
+</script>
+</body>
+</html>

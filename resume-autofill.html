@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charSet="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="assets/css/dd75fc5118fc4458.css" data-precedence="next"/>
+<link rel="stylesheet" href="assets/css/ff5b413908a5c974.css" data-precedence="next"/>
+<title>Offercome - 大学生秋招投递管理</title>
+<meta name="description" content="专为大学生设计的秋招投递管理工具"/>
+<link rel="shortcut icon" href="icon.svg"/>
+<link rel="icon" href="icon.svg"/>
+<link rel="apple-touch-icon" href="icon.svg"/>
+</head>
+<body>
+<div class="min-h-screen bg-[linear-gradient(135deg,#f8fbff_0%,#edf5ff_48%,#f7fbff_100%)]">
+<div class="lg:grid lg:min-h-screen lg:grid-cols-[272px_1fr]">
+<aside class="hidden border-r border-[#DDEAFF]/90 bg-white/88 shadow-[8px_0_32px_rgba(37,99,235,0.05)] backdrop-blur-xl lg:block">
+<div class="sticky top-0 flex h-screen min-h-0 flex-col overflow-hidden px-5 py-4 xl:py-6 [@media(max-height:760px)]:py-3">
+<a class="mb-5 flex shrink-0 items-center gap-3 px-1 xl:mb-8 [@media(max-height:760px)]:mb-3" href="home.html">
+<div class="relative flex shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-blue-700 text-white shadow-[0_12px_26px_rgba(37,99,235,0.22)] h-12 w-12 [@media(max-height:760px)]:h-10 [@media(max-height:760px)]:w-10">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-6 w-6 [@media(max-height:760px)]:h-5 [@media(max-height:760px)]:w-5">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles absolute -right-1 -top-1 h-4 w-4 rounded-full bg-white p-0.5 text-blue-500 shadow-sm">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg></div>
+<div class="min-w-0">
+<p class="text-[22px] font-bold leading-tight text-slate-950">Offer<span class="text-primary">come</span></p>
+<p class="mt-1 text-xs leading-5 text-slate-500 [@media(max-height:760px)]:hidden">专为大学生设计的秋招投递管理工具</p></div>
+</a>
+<nav class="scrollbar-thin min-h-0 flex-1 space-y-1.5 overflow-y-auto pr-1">
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="home.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<rect width="7" height="9" x="3" y="3" rx="1">
+</rect>
+<rect width="7" height="5" x="14" y="3" rx="1">
+</rect>
+<rect width="7" height="9" x="14" y="12" rx="1">
+</rect>
+<rect width="7" height="5" x="3" y="16" rx="1">
+</rect>
+</svg>
+<span>总览</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="jobs.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>
+<span>我的投递</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="companies.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path>
+<path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path>
+<path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path>
+<path d="M10 6h4"></path>
+<path d="M10 10h4"></path>
+<path d="M10 14h4"></path>
+<path d="M10 18h4"></path>
+</svg>
+<span>校招信息库</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="jobs-new.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-plus2 h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M3 15h6"></path>
+<path d="M6 12v6"></path>
+</svg>
+<span>添加岗位</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="resumes.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M10 9H8"></path>
+<path d="M16 13H8"></path>
+<path d="M16 17H8"></path>
+</svg>
+<span>简历管理</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="resumes-builder.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-pen-line h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="m18 5-2.414-2.414A2 2 0 0 0 14.172 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2"></path>
+<path d="M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path>
+<path d="M8 18h1"></path>
+</svg>
+<span>简历制作</span>
+</a>
+<a aria-current="page" class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2 bg-blue-50 text-primary shadow-[inset_0_0_0_1px_rgba(59,130,246,0.12),0_10px_22px_rgba(37,99,235,0.08)]" href="resume-autofill.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-primary">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg>
+<span>自动填充</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="ai-match.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M12 8V4H8"></path>
+<rect width="16" height="12" x="4" y="8" rx="2">
+</rect>
+<path d="M2 14h2"></path>
+<path d="M20 14h2"></path>
+<path d="M15 13v2"></path>
+<path d="M9 13v2"></path>
+</svg>
+<span>AI 匹配</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="resumes-optimize.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand-sparkles h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path>
+<path d="m14 7 3 3"></path>
+<path d="M5 6v4"></path>
+<path d="M19 14v4"></path>
+<path d="M10 2v2"></path>
+<path d="M7 8H3"></path>
+<path d="M21 16h-4"></path>
+<path d="M11 3H9"></path>
+</svg>
+<span>简历优化</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="review.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-list h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="M12 11h4"></path>
+<path d="M12 16h4"></path>
+<path d="M8 11h.01"></path>
+<path d="M8 16h.01"></path>
+</svg>
+<span>投递复盘</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="profile.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<circle cx="12" cy="8" r="5">
+</circle>
+<path d="M20 21a8 8 0 0 0-16 0"></path>
+</svg>
+<span>个人中心</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="pricing.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+<path d="M18 17V9"></path>
+<path d="M13 17V5"></path>
+<path d="M8 17v-3"></path>
+</svg>
+<span>会员中心</span>
+</a>
+<a class="group flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-blue-50/80 hover:text-primary [@media(max-height:760px)]:py-2" href="free-benefits.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-105 text-slate-500">
+<rect x="3" y="8" width="18" height="4" rx="1">
+</rect>
+<path d="M12 8v13"></path>
+<path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+<path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+</svg>
+<span>免费福利</span>
+</a>
+</nav>
+<div class="shrink-0 pt-3 [@media(max-height:760px)]:pt-2">
+<div class="[@media(max-height:760px)]:hidden">
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" href="login.html?redirect=%2Fresume-autofill%2F">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-in h-4 w-4">
+<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+<polyline points="10 17 15 12 10 7"></polyline>
+<line x1="15" x2="3" y1="12" y2="12"></line>
+</svg>登录 / 注册</a></div>
+<div class="hidden [@media(max-height:760px)]:block">
+<a class="inline-flex min-w-0 items-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-[0_10px_22px_rgba(37,99,235,0.22)] hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-10 px-4 py-2 w-full justify-between" href="login.html?redirect=%2Fresume-autofill%2F">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-in h-4 w-4">
+<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+<polyline points="10 17 15 12 10 7"></polyline>
+<line x1="15" x2="3" y1="12" y2="12"></line>
+</svg>
+<span class="sm:hidden">登录</span>
+<span class="hidden sm:inline">登录 / 注册</span>
+</a></div></div></div>
+</aside>
+<div class="min-w-0">
+<header class="sticky top-0 z-20 border-b border-[#DDEAFF] bg-white/92 px-4 py-3 shadow-sm backdrop-blur-xl lg:hidden">
+<div class="mb-3 flex items-center justify-between gap-3">
+<a class="flex min-w-0 items-center gap-2" href="home.html">
+<div class="relative flex shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-blue-700 text-white shadow-[0_12px_26px_rgba(37,99,235,0.22)] h-9 w-9">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-5 w-5">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles absolute -right-1 -top-1 h-4 w-4 rounded-full bg-white p-0.5 text-blue-500 shadow-sm">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg></div>
+<div class="min-w-0">
+<p class="truncate text-base font-bold leading-tight">Offer<span class="text-primary">come</span></p>
+<p class="truncate text-xs text-muted-foreground">别再用 Excel 管秋招了</p></div>
+</a>
+<a class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-[0_10px_22px_rgba(37,99,235,0.22)] hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-10 px-4 py-2" href="login.html?redirect=%2Fresume-autofill%2F">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-in h-4 w-4">
+<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+<polyline points="10 17 15 12 10 7"></polyline>
+<line x1="15" x2="3" y1="12" y2="12"></line>
+</svg>
+<span class="sm:hidden">登录</span>
+<span class="hidden sm:inline">登录 / 注册</span>
+</a></div>
+<nav class="scrollbar-thin -mx-4 flex gap-2 overflow-x-auto px-4 pb-1">
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="home.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard h-3.5 w-3.5">
+<rect width="7" height="9" x="3" y="3" rx="1">
+</rect>
+<rect width="7" height="5" x="14" y="3" rx="1">
+</rect>
+<rect width="7" height="9" x="14" y="12" rx="1">
+</rect>
+<rect width="7" height="5" x="3" y="16" rx="1">
+</rect>
+</svg>总览</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="jobs.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-3.5 w-3.5">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>我的投递</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="companies.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 h-3.5 w-3.5">
+<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path>
+<path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path>
+<path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path>
+<path d="M10 6h4"></path>
+<path d="M10 10h4"></path>
+<path d="M10 14h4"></path>
+<path d="M10 18h4"></path>
+</svg>校招信息库</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="jobs-new.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-plus2 h-3.5 w-3.5">
+<path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M3 15h6"></path>
+<path d="M6 12v6"></path>
+</svg>添加岗位</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="resumes.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text h-3.5 w-3.5">
+<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M10 9H8"></path>
+<path d="M16 13H8"></path>
+<path d="M16 17H8"></path>
+</svg>简历管理</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="resumes-builder.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-pen-line h-3.5 w-3.5">
+<path d="m18 5-2.414-2.414A2 2 0 0 0 14.172 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2"></path>
+<path d="M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path>
+<path d="M8 18h1"></path>
+</svg>简历制作</a>
+<a aria-current="page" class="flex shrink-0 items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-medium transition-all border-blue-200 bg-blue-50 text-primary shadow-sm" href="resume-autofill.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-3.5 w-3.5">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg>自动填充</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="ai-match.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot h-3.5 w-3.5">
+<path d="M12 8V4H8"></path>
+<rect width="16" height="12" x="4" y="8" rx="2">
+</rect>
+<path d="M2 14h2"></path>
+<path d="M20 14h2"></path>
+<path d="M15 13v2"></path>
+<path d="M9 13v2"></path>
+</svg>AI 匹配</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="resumes-optimize.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand-sparkles h-3.5 w-3.5">
+<path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"></path>
+<path d="m14 7 3 3"></path>
+<path d="M5 6v4"></path>
+<path d="M19 14v4"></path>
+<path d="M10 2v2"></path>
+<path d="M7 8H3"></path>
+<path d="M21 16h-4"></path>
+<path d="M11 3H9"></path>
+</svg>简历优化</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="review.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-list h-3.5 w-3.5">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="M12 11h4"></path>
+<path d="M12 16h4"></path>
+<path d="M8 11h.01"></path>
+<path d="M8 16h.01"></path>
+</svg>投递复盘</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="profile.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round h-3.5 w-3.5">
+<circle cx="12" cy="8" r="5">
+</circle>
+<path d="M20 21a8 8 0 0 0-16 0"></path>
+</svg>个人中心</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="pricing.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column h-3.5 w-3.5">
+<path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+<path d="M18 17V9"></path>
+<path d="M13 17V5"></path>
+<path d="M8 17v-3"></path>
+</svg>会员中心</a>
+<a class="flex shrink-0 items-center gap-1.5 rounded-lg border border-[#DDEAFF] bg-white px-3 py-2 text-xs font-medium text-slate-600 transition-all" href="free-benefits.html">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift h-3.5 w-3.5">
+<rect x="3" y="8" width="18" height="4" rx="1">
+</rect>
+<path d="M12 8v13"></path>
+<path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+<path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path>
+</svg>免费福利</a>
+</nav>
+</header>
+<main class="mx-auto min-w-0 w-full max-w-[1480px] px-3 py-4 sm:px-6 lg:px-8 lg:py-8 xl:px-10">
+<div class="relative min-h-[calc(100vh-8rem)]">
+<div aria-hidden="false" class="">
+<div class="mb-6 flex min-w-0 flex-col gap-4 md:flex-row md:items-end md:justify-between">
+<div class="min-w-0 max-w-3xl">
+<p class="mb-2 text-sm font-medium text-primary">简历自动填充</p>
+<h1 class="break-words text-2xl font-semibold tracking-normal text-foreground sm:text-3xl">把投递常用简历信息整理好</h1>
+<p class="mt-2 break-words text-sm leading-6 text-muted-foreground sm:text-base">维护结构化简历信息，在招聘表单中一键动填充常用内容，减少重复填写</p></div>
+<div class="flex w-full min-w-0 flex-wrap gap-2 md:w-auto md:justify-end">
+<div class="flex w-full flex-col items-stretch gap-2 sm:w-[548px] sm:flex-row sm:items-stretch sm:justify-end">
+<div class="flex flex-col gap-2 sm:w-[418px] sm:shrink-0 sm:flex-row">
+<button type="button" class="group relative flex h-[60px] min-w-0 items-center gap-2 rounded-lg border border-sky-300 bg-gradient-to-r from-cyan-400 via-sky-500 to-blue-600 px-3 py-2 text-left text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg disabled:pointer-events-none disabled:opacity-60 sm:w-[205px]">
+<span class="relative flex h-8 w-8 shrink-0 items-center justify-center">
+<img alt="" loading="lazy" decoding="async" data-nimg="fill" class="object-contain" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" src="/images/browser-edge.png"/>
+</span>
+<span class="min-w-0 pr-4">
+<span class="block whitespace-nowrap text-sm font-bold leading-[18px]">前往Edge商店</span>
+<span class="block whitespace-nowrap text-sm font-bold leading-[18px]">下载免费插件</span>
+</span>
+<span class="absolute right-0 top-0 rounded-bl-md rounded-tr-lg bg-white/25 px-1.5 py-0.5 text-[10px] font-bold leading-4 text-white">推荐</span>
+</button>
+<button type="button" class="group relative flex h-[60px] min-w-0 items-center gap-2 rounded-lg border border-blue-500 bg-white px-3 py-2 text-left text-blue-600 shadow-sm transition hover:-translate-y-0.5 hover:bg-blue-50 hover:shadow-lg disabled:pointer-events-none disabled:opacity-60 sm:w-[205px]">
+<span class="relative flex h-8 w-8 shrink-0 items-center justify-center">
+<img alt="" loading="lazy" decoding="async" data-nimg="fill" class="object-contain" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" src="/images/browser-chrome.png"/>
+</span>
+<span class="min-w-0 pr-4">
+<span class="block whitespace-nowrap text-sm font-bold leading-[18px]">一键安装</span>
+<span class="block whitespace-nowrap text-sm font-bold leading-[18px]">Chrome版插件</span>
+</span>
+<span class="absolute right-0 top-0 rounded-bl-md rounded-tr-lg bg-blue-50 px-1.5 py-0.5 text-[10px] font-bold leading-4 text-blue-600">海外</span>
+</button></div>
+<button class="inline-flex min-w-0 items-center justify-center text-center transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-[0_10px_22px_rgba(37,99,235,0.22)] hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-10 py-2 h-[60px] w-full shrink-0 gap-1.5 rounded-lg px-3 text-[13px] font-bold sm:w-[122px]" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-save h-3.5 w-3.5">
+<path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"></path>
+<path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"></path>
+<path d="M7 3v4a1 1 0 0 0 1 1h7"></path>
+</svg>已保存</button></div></div></div>
+<section class="mb-6 rounded-lg border border-blue-100 bg-white/86 p-4 text-sm leading-6 text-slate-600 shadow-sm">
+<div class="flex items-start gap-3">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles mt-0.5 h-5 w-5 shrink-0 text-blue-600">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg>
+<span>可先下载插件；登录后可保存 1 份自动填充信息，并在插件内免费体验 3 次填充。</span></div></section>
+<section class="grid gap-4 md:grid-cols-3">
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 group hover:-translate-y-1 hover:shadow-lift">
+<div class="flex min-h-[148px] items-start justify-between gap-4 p-5">
+<div class="min-w-0">
+<p class="text-sm font-medium text-slate-600">简历信息</p>
+<p class="mt-2 text-3xl font-semibold leading-none text-slate-950">1</p>
+<p class="mt-3 text-xs leading-5 text-slate-500">普通用户可保存 1 份简历信息</p></div>
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br transition-transform duration-200 group-hover:scale-105 from-sky-100 to-blue-50 text-blue-600 shadow-[0_12px_24px_rgba(59,130,246,0.14)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-5 w-5">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg></div></div></div>
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 group hover:-translate-y-1 hover:shadow-lift">
+<div class="flex min-h-[148px] items-start justify-between gap-4 p-5">
+<div class="min-w-0">
+<p class="text-sm font-medium text-slate-600">已填写信息</p>
+<p class="mt-2 text-3xl font-semibold leading-none text-slate-950">1</p>
+<p class="mt-3 text-xs leading-5 text-slate-500">当前：通用简历信息</p></div>
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br transition-transform duration-200 group-hover:scale-105 from-emerald-100 to-teal-50 text-emerald-600 shadow-[0_12px_24px_rgba(16,185,129,0.12)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check h-5 w-5">
+<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path>
+<path d="m9 12 2 2 4-4"></path>
+</svg></div></div></div>
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 group hover:-translate-y-1 hover:shadow-lift">
+<div class="flex min-h-[148px] items-start justify-between gap-4 p-5">
+<div class="min-w-0">
+<p class="text-sm font-medium text-slate-600">多段信息</p>
+<p class="mt-2 text-3xl font-semibold leading-none text-slate-950">0</p>
+<p class="mt-3 text-xs leading-5 text-slate-500">教育、经历、项目、技能等</p></div>
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br transition-transform duration-200 group-hover:scale-105 from-violet-100 to-indigo-50 text-violet-600 shadow-[0_12px_24px_rgba(124,58,237,0.12)]">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text h-5 w-5">
+<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M10 9H8"></path>
+<path d="M16 13H8"></path>
+<path d="M16 17H8"></path>
+</svg></div></div></div></section>
+<section class="mt-6 grid gap-4 xl:grid-cols-[300px_minmax(0,1fr)]">
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 h-fit">
+<div class="flex flex-col gap-1.5 p-5">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown h-5 w-5 text-amber-600">
+<path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"></path>
+<path d="M5 21h14"></path>
+</svg>
+<h3 class="text-base font-semibold leading-none">简历信息版本</h3></div>
+<p class="text-sm text-muted-foreground">简历信息已准备好。</p></div>
+<div class="p-5 pt-0 space-y-3">
+<div class="grid gap-2">
+<button type="button" class="rounded-lg border px-3 py-3 text-left text-sm transition-colors hover:border-blue-200 hover:bg-blue-50/60 border-blue-200 bg-blue-50 text-primary">
+<span class="block truncate font-semibold">通用简历信息</span>
+<span class="mt-1 block truncate text-xs text-muted-foreground">待补充关键信息</span>
+</button></div>
+<div class="grid gap-2">
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>新建</button>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy h-4 w-4">
+<rect width="14" height="14" x="8" y="8" rx="2" ry="2">
+</rect>
+<path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+</svg>复制当前</button>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-10 px-4 py-2 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除当前</button></div></div></div>
+<div class="min-w-0">
+<section class="grid gap-4 xl:grid-cols-[minmax(0,1fr)_360px]">
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200">
+<div class="flex flex-col gap-1.5 p-5">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-5 w-5 text-primary">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg>
+<h3 class="text-base font-semibold leading-none">简历信息</h3></div>
+<p class="text-sm text-muted-foreground">按照真实投递表单维护信息，多段经历可继续添加。</p></div>
+<div class="p-5 pt-0 space-y-7">
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text h-4 w-4 text-primary">
+<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M10 9H8"></path>
+<path d="M16 13H8"></path>
+<path d="M16 17H8"></path>
+</svg>基础信息</h3>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">简历信息名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value="通用简历信息"/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">姓名</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">性别</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="男">男</option>
+<option value="女">女</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">民族</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 汉族" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">国家/地区</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="中国">中国</option>
+<option value="中国大陆">中国大陆</option>
+<option value="中国香港">中国香港</option>
+<option value="中国澳门">中国澳门</option>
+<option value="中国台湾">中国台湾</option>
+<option value="海外">海外</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">手机号</label>
+<div class="grid gap-2 sm:grid-cols-[92px_minmax(0,1fr)]">
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value="86"/>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">邮箱</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">证件类型</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="居民身份证">居民身份证</option>
+<option value="中国居民身份证">中国居民身份证</option>
+<option value="护照">护照</option>
+<option value="港澳居民来往内地通行证">港澳居民来往内地通行证</option>
+<option value="台湾居民来往大陆通行证">台湾居民来往大陆通行证</option>
+<option value="外国人永久居留身份证">外国人永久居留身份证</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">证件号码</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">当前所在地/居住城市</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 陕西省 西安市" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">籍贯</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">户籍所在地</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">通讯地址</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">邮政编码</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">出生日期</label>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="例如 2001-08" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">政治面貌</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="中共党员">中共党员</option>
+<option value="中共预备党员">中共预备党员</option>
+<option value="共青团员">共青团员</option>
+<option value="群众">群众</option>
+<option value="民主党派">民主党派</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">身高</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 175cm" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">体重</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 65kg" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">健康状况</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="良好">良好</option>
+<option value="健康">健康</option>
+<option value="一般">一般</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">婚姻状况</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="未婚">未婚</option>
+<option value="已婚">已婚</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">微信号</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">QQ</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">紧急联系人</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">紧急联系人关系</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="父亲">父亲</option>
+<option value="母亲">母亲</option>
+<option value="兄弟姐妹">兄弟姐妹</option>
+<option value="配偶">配偶</option>
+<option value="朋友">朋友</option>
+<option value="同学">同学</option>
+<option value="导师">导师</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">紧急联系电话</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">个人网站</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">GitHub</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">Gitee</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">博客主页</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 CSDN / 掘金 / 个人博客" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">LinkedIn</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">其他社交账号</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 牛客主页 / 微信公众号 / 作品主页" value=""/></div></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-4 w-4 text-primary">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>投递偏好</h3>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">期望职位</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">期望城市</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">期望工作城市</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 深圳、北京、上海" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">参加面试城市</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 远程面试 / 深圳" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">工作年限</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="应届生">应届生</option>
+<option value="无工作经验">无工作经验</option>
+<option value="1年以内">1年以内</option>
+<option value="1-3年">1-3年</option>
+<option value="3-5年">3-5年</option>
+<option value="5年以上">5年以上</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">期望薪资</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 18k-25k / 面议" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">到岗/入职时间</label>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="例如 2026-07" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">求职类型</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="校招">校招</option>
+<option value="实习">实习</option>
+<option value="社招">社招</option>
+<option value="提前批">提前批</option>
+<option value="秋招">秋招</option>
+<option value="春招">春招</option>
+<option value="暑期实习">暑期实习</option>
+<option value="日常实习">日常实习</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">工作性质</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="全职">全职</option>
+<option value="实习">实习</option>
+<option value="兼职">兼职</option>
+<option value="项目制">项目制</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">工作方式</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="现场">现场</option>
+<option value="远程">远程</option>
+<option value="混合">混合</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">实习周期</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 3个月以上" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">每周可实习天数</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 每周 5 天" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否接受异地</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否接受调剂</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否接受地点调剂</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否接受部门调剂</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">意向行业</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">意向方向</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">感兴趣事业群</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 TEG / CSIG / WXG" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">感兴趣部门</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 无明确意向 / 云产品部" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">内推码</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">招聘信息来源</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="官网">官网</option>
+<option value="内推">内推</option>
+<option value="牛客">牛客</option>
+<option value="学校就业网">学校就业网</option>
+<option value="公众号">公众号</option>
+<option value="宣讲会">宣讲会</option>
+<option value="招聘会">招聘会</option>
+<option value="BOSS直聘">BOSS直聘</option>
+<option value="猎聘">猎聘</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">其他城市说明</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 海外城市无法选择时填写" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否有目标公司亲属</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check h-4 w-4 text-primary">
+<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path>
+<path d="m9 12 2 2 4-4"></path>
+</svg>自我介绍与个人优势</h3>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">个人摘要</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-28">
+</textarea></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">自我介绍</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-32">
+</textarea></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">个人优势</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-32">
+</textarea></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">求职动机</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-28">
+</textarea></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">职业规划</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-28">
+</textarea></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">选择公司原因</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-28">
+</textarea></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">补充说明</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-28">
+</textarea></div></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scroll-text h-4 w-4 text-primary">
+<path d="M15 12h-5"></path>
+<path d="M15 8h-5"></path>
+<path d="M19 17V5a2 2 0 0 0-2-2H4"></path>
+<path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"></path>
+</svg>招聘问答</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">问题或字段名</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 为什么选择我们 / 最快到岗时间" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">填写内容</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-24">
+</textarea></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加招聘问答</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap h-4 w-4 text-primary">
+<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+<path d="M22 10v6"></path>
+<path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+</svg>教育背景</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">学校名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">学院名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">专业名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">学历</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="博士研究生">博士研究生</option>
+<option value="硕士研究生">硕士研究生</option>
+<option value="大学本科">大学本科</option>
+<option value="本科">本科</option>
+<option value="大专">大专</option>
+<option value="专科">专科</option>
+<option value="高中及以下">高中及以下</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">学校所在地</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 深圳 / 上海 / 中国香港" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">时间</label>
+<div class="grid gap-2 sm:grid-cols-[1fr_auto_1fr_auto] sm:items-center">
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="开始时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<span class="hidden text-muted-foreground sm:inline">-</span>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="结束时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">成绩排名</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="前5%">前5%</option>
+<option value="前10%">前10%</option>
+<option value="前15%">前15%</option>
+<option value="前20%">前20%</option>
+<option value="前30%">前30%</option>
+<option value="前40%">前40%</option>
+<option value="前50%">前50%</option>
+<option value="50%以后">50%以后</option>
+<option value="无排名">无排名</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">GPA</label>
+<div class="grid gap-2 sm:grid-cols-[minmax(0,1fr)_120px]">
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 3.7" value=""/>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="满分" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否全日制</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">受教育类型</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="统招全日制">统招全日制</option>
+<option value="非全日制">非全日制</option>
+<option value="交换学习">交换学习</option>
+<option value="联合培养">联合培养</option>
+<option value="海外学历">海外学历</option>
+<option value="自考本科">自考本科</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">专业类别</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 计算机类 / 机械类" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否交流学习</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否联合办学</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">本博连读/直博</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="否">否</option>
+<option value="直博">直博</option>
+<option value="本博连读">本博连读</option>
+<option value="硕博连读">硕博连读</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">前置专科/专升本情况</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="否">否</option>
+<option value="专升本">专升本</option>
+<option value="专转本">专转本</option>
+<option value="自考本科">自考本科</option>
+<option value="持有前置专科学历">持有前置专科学历</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">是否国家重点实验室</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="是">是</option>
+<option value="否">否</option>
+<option value="可沟通">可沟通</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">实验室</label>
+<div class="grid gap-2 sm:grid-cols-[120px_minmax(0,1fr)]">
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">级别</option>
+<option value="无">无</option>
+<option value="国家级">国家级</option>
+<option value="省部级">省部级</option>
+<option value="校级">校级</option>
+<option value="企业联合实验室">企业联合实验室</option>
+<option value="其他">其他</option>
+</select>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="实验室名称" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">导师</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">研究方向</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加教育背景</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-languages h-4 w-4 text-primary">
+<path d="m5 8 6 6"></path>
+<path d="m4 14 6-6 2-3"></path>
+<path d="M2 5h12"></path>
+<path d="M7 2h1"></path>
+<path d="m22 22-5-10-5 10"></path>
+<path d="M14 18h6"></path>
+</svg>语言水平</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">语言类型</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="英语">英语</option>
+<option value="日语">日语</option>
+<option value="韩语">韩语</option>
+<option value="法语">法语</option>
+<option value="德语">德语</option>
+<option value="西班牙语">西班牙语</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">语言水平</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="母语">母语</option>
+<option value="流利">流利</option>
+<option value="熟练">熟练</option>
+<option value="日常会话">日常会话</option>
+<option value="基础">基础</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">语言考试</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="CET-4">CET-4</option>
+<option value="CET-6">CET-6</option>
+<option value="IELTS">IELTS</option>
+<option value="TOEFL">TOEFL</option>
+<option value="TEM-4">TEM-4</option>
+<option value="TEM-8">TEM-8</option>
+<option value="JLPT N1">JLPT N1</option>
+<option value="JLPT N2">JLPT N2</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">考试分数</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加语言水平</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business h-4 w-4 text-primary">
+<path d="M12 12h.01"></path>
+<path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+<path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+<rect width="20" height="14" x="2" y="6" rx="2">
+</rect>
+</svg>工作/实习经历</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">公司名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">部门名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">职位名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">工作类型</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="实习">实习</option>
+<option value="全职">全职</option>
+<option value="兼职">兼职</option>
+<option value="项目经历">项目经历</option>
+<option value="校园实践">校园实践</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">时间</label>
+<div class="grid gap-2 sm:grid-cols-[1fr_auto_1fr_auto] sm:items-center">
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="开始时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<span class="hidden text-muted-foreground sm:inline">-</span>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="结束时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<label class="flex items-center gap-2 text-sm text-slate-700">
+<input type="checkbox"/>至今</label></div></div>
+<div class="md:col-span-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">工作描述</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-28">
+</textarea></div></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加工作/实习经历</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-git2 h-4 w-4 text-primary">
+<path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"></path>
+<circle cx="13" cy="12" r="2">
+</circle>
+<path d="M18 19c-2.8 0-5-2.2-5-5v8"></path>
+<circle cx="20" cy="19" r="2">
+</circle>
+</svg>项目经历</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">项目名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">项目角色</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">时间</label>
+<div class="grid gap-2 sm:grid-cols-[1fr_auto_1fr_auto] sm:items-center">
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="开始时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<span class="hidden text-muted-foreground sm:inline">-</span>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="结束时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<label class="flex items-center gap-2 text-sm text-slate-700">
+<input type="checkbox"/>至今</label></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">项目链接</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="md:col-span-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">项目技术栈</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="md:col-span-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">项目描述</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-28">
+</textarea></div></div>
+<div class="md:col-span-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">项目亮点</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-24">
+</textarea></div></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加项目经历</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open h-4 w-4 text-primary">
+<path d="M12 7v14"></path>
+<path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path>
+</svg>校园经历</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">校园经历名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">角色</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">级别</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="校级">校级</option>
+<option value="院级">院级</option>
+<option value="班级">班级</option>
+<option value="社团">社团</option>
+<option value="学生会">学生会</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">时间</label>
+<div class="grid gap-2 sm:grid-cols-[1fr_auto_1fr_auto] sm:items-center">
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="开始时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<span class="hidden text-muted-foreground sm:inline">-</span>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="结束时间" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<label class="flex items-center gap-2 text-sm text-slate-700">
+<input type="checkbox"/>至今</label></div></div>
+<div class="md:col-span-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">校园经历描述</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-24">
+</textarea></div></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加校园经历</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-badge h-4 w-4 text-primary">
+<path d="M12 22h6a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"></path>
+<path d="M7 16.5 8 22l-3-1-3 1 1-5.5"></path>
+</svg>作品与附件</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 作品集 / 开源主页 / 论文附件" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">链接</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">密码或提取码</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">说明</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-20">
+</textarea></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加作品或附件</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-badge h-4 w-4 text-primary">
+<path d="M12 22h6a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"></path>
+<path d="M7 16.5 8 22l-3-1-3 1 1-5.5"></path>
+</svg>家庭成员</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">关系</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="父亲">父亲</option>
+<option value="母亲">母亲</option>
+<option value="兄弟姐妹">兄弟姐妹</option>
+<option value="配偶">配偶</option>
+<option value="朋友">朋友</option>
+<option value="同学">同学</option>
+<option value="导师">导师</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">姓名</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">工作单位</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">职务</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">联系电话</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">邮箱</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加家庭成员</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-medal h-4 w-4 text-primary">
+<path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"></path>
+<path d="M11 12 5.12 2.2"></path>
+<path d="m13 12 5.88-9.8"></path>
+<path d="M8 7h8"></path>
+<circle cx="12" cy="17" r="5">
+</circle>
+<path d="M12 18v-2h-.5"></path>
+</svg>荣誉</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">获奖类型</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="奖学金">奖学金</option>
+<option value="竞赛获奖">竞赛获奖</option>
+<option value="荣誉称号">荣誉称号</option>
+<option value="优秀学生干部">优秀学生干部</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">荣誉名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">获奖时间</label>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="例如 2025-06" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">荣誉描述</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-20">
+</textarea></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加荣誉</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-badge h-4 w-4 text-primary">
+<path d="M12 22h6a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"></path>
+<path d="M7 16.5 8 22l-3-1-3 1 1-5.5"></path>
+</svg>证书</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">证书名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">发证机构</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">获证时间</label>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="请选择月份" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加证书</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench h-4 w-4 text-primary">
+<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+</svg>技能水平</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">技能类型</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 Java / MySQL" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">技能水平</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="了解">了解</option>
+<option value="熟悉">熟悉</option>
+<option value="熟练">熟练</option>
+<option value="精通">精通</option>
+<option value="专家">专家</option>
+<option value="其他">其他</option>
+</select></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加技能水平</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check h-4 w-4 text-primary">
+<rect width="8" height="4" x="8" y="2" rx="1" ry="1">
+</rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="m9 14 2 2 4-4"></path>
+</svg>考试</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">考试名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 笔试 / 资格考试 / 在线测评" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">考试成绩</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">考试时间</label>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="例如 2026-05" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">说明</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-20">
+</textarea></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加考试</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scroll-text h-4 w-4 text-primary">
+<path d="M15 12h-5"></path>
+<path d="M15 8h-5"></path>
+<path d="M19 17V5a2 2 0 0 0-2-2H4"></path>
+<path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"></path>
+</svg>论文/专利</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">类型</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="论文">论文</option>
+<option value="发明专利">发明专利</option>
+<option value="实用新型专利">实用新型专利</option>
+<option value="外观专利">外观专利</option>
+<option value="软著">软著</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">论文/专利名称</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">发表/授权渠道</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">作者顺序</label>
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50">
+<option value="" selected="">请选择</option>
+<option value="第一作者">第一作者</option>
+<option value="第二作者">第二作者</option>
+<option value="共同一作">共同一作</option>
+<option value="通讯作者">通讯作者</option>
+<option value="第一发明人">第一发明人</option>
+<option value="第二发明人">第二发明人</option>
+<option value="参与作者">参与作者</option>
+<option value="其他">其他</option>
+</select></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">影响因子</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">专利号</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">发表/授权时间</label>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="例如 2025-06" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">论文/专利链接</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">详情</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-20">
+</textarea></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加论文/专利</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy h-4 w-4 text-primary">
+<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+<path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+<path d="M4 22h16"></path>
+<path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+<path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+<path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+</svg>竞赛</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-2">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">获奖大赛</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">奖项</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 一等奖 / 金奖" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">时间</label>
+<div class="relative min-w-0">
+<input type="text" inputMode="numeric" placeholder="请选择月份" class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 pr-9 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">说明</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-20">
+</textarea></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加竞赛</button></div></section>
+<section class="space-y-4 border-t border-blue-50 pt-5 first:border-t-0 first:pt-0">
+<h3 class="flex items-center gap-2 text-base font-semibold text-slate-950">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-badge h-4 w-4 text-primary">
+<path d="M12 22h6a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path>
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"></path>
+<path d="M7 16.5 8 22l-3-1-3 1 1-5.5"></path>
+</svg>证明人</h3>
+<div class="space-y-4">
+<div class="rounded-lg border border-slate-100 bg-slate-50/70 p-4">
+<div class="mb-4 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold text-slate-700">第 <!-- -->1<!-- --> 段</span>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 min-h-9 px-3 py-1.5 text-rose-600 hover:bg-rose-50 hover:text-rose-700" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 h-4 w-4">
+<path d="M3 6h18"></path>
+<path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+<path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+<line x1="10" x2="10" y1="11" y2="17"></line>
+<line x1="14" x2="14" y1="11" y2="17"></line>
+</svg>删除这段信息</button></div>
+<div class="grid gap-4 md:grid-cols-3">
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">姓名</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">身份</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" placeholder="例如 导师 / 辅导员" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">单位</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">职务</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">联系电话</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div>
+<div class="grid gap-2">
+<label class="text-sm font-medium leading-none text-foreground">邮箱</label>
+<input class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" value=""/></div></div></div>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] bg-white/90 text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus h-4 w-4">
+<path d="M5 12h14"></path>
+<path d="M12 5v14"></path>
+</svg>添加证明人</button></div></section></div></div>
+<div class="space-y-4 xl:sticky xl:top-6 xl:self-start">
+<div class="min-w-0 max-w-full rounded-lg border border-[#E5EDFF] bg-white/95 text-card-foreground shadow-soft backdrop-blur transition-all duration-200 xl:max-h-[calc(100vh-3rem)] xl:overflow-hidden">
+<div class="flex flex-col gap-1.5 p-5">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-search h-5 w-5 text-primary">
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path>
+<path d="m9 18-1.5-1.5"></path>
+<circle cx="5" cy="14" r="3">
+</circle>
+</svg>
+<h3 class="text-base font-semibold leading-none">简历信息识别</h3></div>
+<p class="text-sm text-muted-foreground">选择已管理的简历，或上传文件、粘贴文字后自动整理。</p></div>
+<div class="p-5 pt-0 space-y-3 xl:max-h-[calc(100vh-9rem)] xl:overflow-y-auto">
+<div class="rounded-lg border border-blue-100 bg-blue-50/50 p-3">
+<label class="mb-2 block text-xs font-semibold text-slate-600">从简历管理选择</label>
+<div class="grid gap-2">
+<select class="flex h-10 min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50" disabled="">
+<option value="" selected="">暂无可选择的简历</option>
+</select>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-[#D9E6FF] text-slate-900 shadow-sm hover:-translate-y-0.5 hover:border-blue-200 hover:bg-blue-50/80 hover:text-primary min-h-10 px-4 py-2 w-full bg-white" type="button" disabled="">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-search h-4 w-4">
+<path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+<path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"></path>
+<path d="m9 18-1.5-1.5"></path>
+<circle cx="5" cy="14" r="3">
+</circle>
+</svg>识别所选简历</button></div></div>
+<label class="flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-dashed border-blue-200 bg-blue-50/50 px-3 py-4 text-sm font-medium text-primary transition-colors hover:bg-blue-50">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload h-4 w-4">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+<polyline points="17 8 12 3 7 8"></polyline>
+<line x1="12" x2="12" y1="3" y2="15"></line>
+</svg>上传 PDF、DOC、DOCX 简历<input class="hidden" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"/>
+</label>
+<textarea class="flex min-w-0 w-full rounded-lg border border-input bg-white px-3 py-2 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15 disabled:cursor-not-allowed disabled:opacity-50 min-h-[28rem] resize-y xl:min-h-[32rem] 2xl:min-h-[36rem]" placeholder="也可以直接粘贴简历文本">
+</textarea>
+<button class="inline-flex min-w-0 items-center justify-center gap-2 rounded-lg text-center text-sm font-medium leading-tight transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground shadow-[0_10px_22px_rgba(37,99,235,0.22)] hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lift min-h-10 px-4 py-2 w-full" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-4 w-4">
+<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+<path d="M20 3v4"></path>
+<path d="M22 5h-4"></path>
+<path d="M4 17v2"></path>
+<path d="M5 18H3"></path>
+</svg>识别文字内容</button></div></div></div></section></div></section></div></div>
+<!--$-->
+<!--/$-->
+</main></div></div></div>
+<script src="assets/js/store.js">
+</script>
+<script src="assets/js/ui.js">
+</script>
+<script src="assets/js/app.js">
+</script>
+<script src="assets/js/pages/resume-autofill.js">
+</script>
+</body>
+</html>
